@@ -1,0 +1,51 @@
+{
+  "name": "叠号 非官方源",
+  "identifier": "io.github.kenxtbecdi7690.diehao",
+  "subtitle": "叠号 iOS 安装包",
+  "description": "自动从 ldjx7/multi-agent-account-manager 的 GitHub Releases 生成，非原作者维护。",
+  "iconURL": "https://raw.githubusercontent.com/ldjx7/multi-agent-account-manager/main/src-tauri/icons/ios/AppIcon-512@2x.png",
+  "website": "https://github.com/ldjx7/multi-agent-account-manager",
+  "tintColor": "#4A6CF7",
+  "apps": [
+    {
+      "name": "叠号",
+      "bundleIdentifier": "com.ldjx.accountmanager",
+      "developerName": "ldjx7",
+      "subtitle": "AI 助手多账号管理",
+      "localizedDescription": "AI 助手多账号隔离与快速切换工具：Muse、Hark、Cue、小豆、ChatGPT Dot 原生直连，支持自定义网页站点、OpenAI 兼容 API 与多账号群聊协作。\n\n未签名 IPA，由 SideStore 用你的 Apple ID 自签安装。账号隔离需 iOS 17 以上。\n项目主页：https://github.com/ldjx7/multi-agent-account-manager",
+      "iconURL": "https://raw.githubusercontent.com/ldjx7/multi-agent-account-manager/main/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "tintColor": "#4A6CF7",
+      "category": "utilities",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ldjx7/multi-agent-account-manager/main/docs/screenshots/android-muse-accounts.png",
+        "https://raw.githubusercontent.com/ldjx7/multi-agent-account-manager/main/docs/screenshots/android-muse-chat.png"
+      ],
+      "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "0.7.0",
+          "date": "2026-12-10",
+          "localizedDescription": "- chore(release): v0.7.0 — built-in brain, local & remote computer use, MCP bridge, group chat & proxy pool upgrades",
+          "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.7.0/account-manager-ios-unsigned.ipa",
+          "size": 19547884,
+          "sha256": "ef7a942c05656349e2d3043885dd712d1d6c8af98d8dc9300b6c2164db97ea01",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.7.0",
+      "versionDate": "2026-12-10",
+      "versionDescription": "- chore(release): v0.7.0 — built-in brain, local & remote computer use, MCP bridge, group chat & proxy pool upgrades",
+      "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.7.0/account-manager-ios-unsigned.ipa",
+      "size": 19547884,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描局域网同步二维码，快速导入账号与登录态",
+          "NSLocalNetworkUsageDescription": "用于局域网多端加密同步账号与登录态",
+          "NSMicrophoneUsageDescription": "用于在 AI 助手页面中进行实时语音对话"
+        }
+      }
+    }
+  ],
+  "news": []
+}
